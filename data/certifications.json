@@ -1,0 +1,18 @@
+{
+  "soc analyst": [
+    {"name": "Google Cybersecurity Certificate", "issuer": "Google", "cost_usd": 49, "duration_weeks": 6},
+    {"name": "CompTIA Security+", "issuer": "CompTIA", "cost_usd": 392, "duration_weeks": 8},
+    {"name": "Splunk Core Certified User", "issuer": "Splunk", "cost_usd": 0, "duration_weeks": 2}
+  ],
+  "data analyst": [
+    {"name": "Google Data Analytics Certificate", "issuer": "Google", "cost_usd": 49, "duration_weeks": 6},
+    {"name": "Microsoft Power BI Data Analyst", "issuer": "Microsoft", "cost_usd": 99, "duration_weeks": 4}
+  ],
+  "frontend developer": [
+    {"name": "Meta Front-End Developer Certificate", "issuer": "Meta", "cost_usd": 49, "duration_weeks": 7}
+  ],
+  "ml engineer": [
+    {"name": "TensorFlow Developer Certificate", "issuer": "Google", "cost_usd": 100, "duration_weeks": 6},
+    {"name": "AWS Certified Machine Learning - Specialty", "issuer": "AWS", "cost_usd": 300, "duration_weeks": 8}
+  ]
+}

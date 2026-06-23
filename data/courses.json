@@ -1,0 +1,29 @@
+{
+  "SIEM": [
+    {"name": "Splunk Fundamentals", "provider": "Splunk", "hours": 8, "level": "beginner"},
+    {"name": "SIEM & Log Analysis Basics", "provider": "Coursera", "hours": 12, "level": "beginner"}
+  ],
+  "Splunk": [
+    {"name": "Splunk Core Certified User Path", "provider": "Splunk", "hours": 15, "level": "beginner"},
+    {"name": "Splunk Search & Reporting Labs", "provider": "Cybrary", "hours": 10, "level": "intermediate"}
+  ],
+  "Incident Response": [
+    {"name": "Incident Response Fundamentals", "provider": "Coursera", "hours": 10, "level": "beginner"},
+    {"name": "Digital Forensics & IR Workshop", "provider": "SANS", "hours": 20, "level": "intermediate"}
+  ],
+  "Networking": [
+    {"name": "Networking Basics for Security", "provider": "Google Cybersecurity Certificate", "hours": 14, "level": "beginner"}
+  ],
+  "Linux": [
+    {"name": "Linux Command Line Essentials", "provider": "Coursera", "hours": 8, "level": "beginner"}
+  ],
+  "SQL": [
+    {"name": "SQL for Data Analysis", "provider": "Coursera", "hours": 10, "level": "beginner"}
+  ],
+  "React": [
+    {"name": "React - The Complete Guide", "provider": "Udemy", "hours": 20, "level": "intermediate"}
+  ],
+  "Machine Learning": [
+    {"name": "Machine Learning Specialization", "provider": "Coursera (DeepLearning.AI)", "hours": 40, "level": "intermediate"}
+  ]
+}

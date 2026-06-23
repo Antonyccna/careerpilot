@@ -1,0 +1,22 @@
+{
+  "soc analyst": {
+    "title": "SOC Analyst",
+    "required_skills": ["Linux", "Networking", "SIEM", "Splunk", "Incident Response", "Python"],
+    "nice_to_have": ["Threat Hunting", "Cloud Security"]
+  },
+  "data analyst": {
+    "title": "Data Analyst",
+    "required_skills": ["SQL", "Excel", "Python", "Data Visualization", "Statistics"],
+    "nice_to_have": ["Tableau", "A/B Testing"]
+  },
+  "frontend developer": {
+    "title": "Frontend Developer",
+    "required_skills": ["JavaScript", "React", "HTML", "CSS", "Git"],
+    "nice_to_have": ["TypeScript", "Testing", "Accessibility"]
+  },
+  "ml engineer": {
+    "title": "ML Engineer",
+    "required_skills": ["Python", "Machine Learning", "PyTorch", "Data Pipelines", "Statistics"],
+    "nice_to_have": ["MLOps", "Cloud (GCP/AWS)", "Docker"]
+  }
+}
